@@ -19,8 +19,8 @@ USER_AGENT = 'Mozilla/5.0 (compatible; Fund-Glance/1.0; +https://<scrubbed-url-d
 
 def fetch(isin):
     urls = [
-        f'https://<scrubbed-url-domain>/funds/factsheet/%7B{isin}%7D',
-        f'https://<scrubbed-url-domain>/funds/factsheet/%7B{isin}%7D',
+        f'https://<scrubbed-url-domain>/funds/factsheet/%7Bisin}',
+        f'https://<scrubbed-url-domain>/funds/factsheet/%7Bisin}',
     ]
     last_error = None
     for url in urls:
