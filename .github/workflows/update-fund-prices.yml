@@ -4,6 +4,10 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '30 20 * * 1-5'
+  push:
+    paths:
+      - '.github/workflows/update-fund-prices.yml'
+      - '.github/scripts/update_prices.py'
 
 permissions:
   contents: write
