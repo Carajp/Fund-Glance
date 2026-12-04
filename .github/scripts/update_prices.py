@@ -18,9 +18,9 @@ INDEX = Path('index.html')
 USER_AGENT = 'Mozilla/5.0 (compatible; Fund-Glance/1.0; +https://<scrubbed-url-domain>/Carajp/Fund-Glance)'
 
 def fetch(isin):
-    urls = [
-        f'https://<scrubbed-url-domain>/funds/factsheet/%7Bisin}',
-        f'https://<scrubbed-url-domain>/funds/factsheet/%7Bisin}',
+        urls = [
+        f'https://investment.fidelity.co.uk/funds/factsheet/{isin}',
+        f'https://professionals.fidelity.co.uk/funds/factsheet/{isin}',
     ]
     last_error = None
     for url in urls:
