@@ -3,7 +3,7 @@ name: Update fund prices
 on:
   workflow_dispatch:
   schedule:
-    - cron: '30 20 * * 1-5'
+    - cron: '0,30 11-21 * * 1-5'
   push:
     paths:
       - '.github/workflows/update-fund-prices.yml'
