@@ -1,36 +1,36 @@
 {
   "GB00BJS8SJ34": {
-    "price": 4.593500000000001,
-    "date": "2026-12-18",
-    "changePct": 1.15,
+    "price": 4.6755,
+    "date": "2026-12-21",
+    "changePct": 1.79,
     "currency": "GBP",
     "source": "FT"
   },
   "GB00B76WP695": {
-    "price": 3.1,
-    "date": "2026-12-18",
-    "changePct": 0.81,
+    "price": 3.13,
+    "date": "2026-12-21",
+    "changePct": 0.99,
     "currency": "GBP",
     "source": "FT"
   },
   "GB00B849DT80": {
-    "price": 4.09,
-    "date": "2026-12-18",
-    "changePct": 1.18,
+    "price": 4.15,
+    "date": "2026-12-21",
+    "changePct": 1.33,
     "currency": "GBP",
     "source": "FT"
   },
   "GB00B59G4Q73": {
-    "price": 898.51,
-    "date": "2026-12-17",
-    "changePct": 2.67,
+    "price": 908.07,
+    "date": "2026-12-18",
+    "changePct": 1.06,
     "currency": "GBP",
     "source": "FT"
   },
   "GB00BMJJJF91": {
-    "price": 4.05,
-    "date": "2026-12-18",
-    "changePct": 2.26,
+    "price": 4.12,
+    "date": "2026-12-21",
+    "changePct": 1.58,
     "currency": "GBP",
     "source": "FT"
   },
@@ -41,5 +41,5 @@
     "currency": "GBP",
     "source": "FT"
   },
-  "_updated": "2026-12-19T00:51:23+00:00"
+  "_updated": "2026-12-21T20:09:20+00:00"
 }
