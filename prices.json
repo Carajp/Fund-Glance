@@ -21,9 +21,9 @@
     "source": "FT"
   },
   "GB00B59G4Q73": {
-    "price": 922.21,
-    "date": "2026-12-23",
-    "changePct": 1.15,
+    "price": 924.54,
+    "date": "2026-12-24",
+    "changePct": 0.25,
     "currency": "GBP",
     "source": "FT"
   },
@@ -35,11 +35,11 @@
     "source": "FT"
   },
   "IE00B76VTL96": {
-    "price": 376.54,
-    "date": "2026-12-23",
-    "changePct": 0.91,
+    "price": 376.97,
+    "date": "2026-12-24",
+    "changePct": 0.11,
     "currency": "GBP",
     "source": "FT"
   },
-  "_updated": "2026-12-24T22:41:11+00:00"
+  "_updated": "2026-12-25T17:35:16+00:00"
 }
