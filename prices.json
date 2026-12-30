@@ -7,16 +7,16 @@
     "source": "FT"
   },
   "GB00B76WP695": {
-    "price": 3.15,
-    "date": "2026-12-29",
-    "changePct": 0.14,
+    "price": 3.16,
+    "date": "2026-12-30",
+    "changePct": 0.3,
     "currency": "GBP",
     "source": "FT"
   },
   "GB00B849DT80": {
-    "price": 4.19,
-    "date": "2026-12-29",
-    "changePct": 0.18,
+    "price": 4.2,
+    "date": "2026-12-30",
+    "changePct": 0.43,
     "currency": "GBP",
     "source": "FT"
   },
@@ -28,9 +28,9 @@
     "source": "FT"
   },
   "GB00BMJJJF91": {
-    "price": 4.16,
-    "date": "2026-12-29",
-    "changePct": 0.35,
+    "price": 4.18,
+    "date": "2026-12-30",
+    "changePct": 0.43,
     "currency": "GBP",
     "source": "FT"
   },
@@ -41,5 +41,5 @@
     "currency": "GBP",
     "source": "FT"
   },
-  "_updated": "2026-12-30T18:22:28+00:00"
+  "_updated": "2026-12-30T23:55:41+00:00"
 }
